@@ -1,7 +1,7 @@
 import React from "react";
 import { useState,useEffect } from "react";
 import axios from "axios";
-import Women_Wear from "./Women_Wear.jsx";
+import Women_wear from "./Women_wear.jsx";
 
 function Womens(){
     const [women_items,setwomen_items] = useState([])
@@ -22,7 +22,7 @@ function Womens(){
         <div className="w-full h-full p-5 bg-gray-100">
             <div className="flex flex-wrap gap-6">
            {women_items.map((item) => {
-            return <Women_Wear key={item.id} item={item} />;
+            return <Women_wear key={item.id} item={item} />;
             })}
            </div>
         </div>
